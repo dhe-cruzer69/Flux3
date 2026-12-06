@@ -1,4 +1,4 @@
-# x4-memory
+# Flux3
 
 **Local-first persistent multi-layer agent memory**
 
